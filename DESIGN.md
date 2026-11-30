@@ -149,6 +149,7 @@ between the first draft and the current one.
   say when a round closed, never imply the work caused it.
 - **Unknowns stay marked**, never filled with a plausible guess.
 - Agent-written lines get flagged for M, never passed off as his voice.
+- **No arrow glyphs on outbound links** (no ↗, ↘, →). Michael, 30 Nov 2026: "i hate the arrow for clickouts." Plain link text only.
 
 ## Process
 
