@@ -59,7 +59,7 @@
       margin: 0 0 0.9em;
     }
     /* body, rules and links may run a little wider than the column on phones */
-    .body, hr, .page-links {
+    .body, hr {
       width: max-content;
       max-width: calc(100vw - 24px);
       position: relative;
@@ -91,23 +91,8 @@
       line-height: var(--body-line-height);
       margin: 0 0 0.35em;
     }
-    .page-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.25em 1em;
-      font-size: calc(var(--col) * 0.045);
-      margin: 0;
-    }
-    .page-links a {
-      color: #888;
-      text-decoration: none;
-      white-space: nowrap;
-      transition: color 0.2s ease;
-    }
-    .page-links a::before { content: '[ '; }
-    .page-links a::after  { content: ' ]'; }
-    .page-links a:hover { color: #dadada; }
+    .status a { color: inherit; text-underline-offset: 0.25em; }
+    .status a:hover { color: #fff; }
     .social-icons {
       display: flex;
       justify-content: space-between;
@@ -148,11 +133,7 @@
       <p>this dual-use dilemma is why AI safety matters</p>
     </div>
     <hr>
-    <p class="status">first works in progress, past work below</p>
-    <nav class="page-links">
-      <a href="/work/">branding + content</a>
-      <a href="/video/">performance + media</a>
-    </nav>
+    <p class="status">first works in progress, past work <a href="/work/">here</a></p>
     <hr>
     <div class="social-icons">
       <a href="https://www.linkedin.com/in/michaelxmachina" target="_blank">
